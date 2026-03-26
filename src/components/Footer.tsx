@@ -6,7 +6,7 @@ const Footer = () => (
       </p>
       <div className="flex justify-center gap-6 mt-4">
         <a
-          href="https://github.com/anshojha-12312163"
+          href="https://github.com/anshojha"
           target="_blank"
           rel="noopener noreferrer"
           className="font-mono text-[10px] text-foreground/60 hover:text-primary transition-colors duration-300 uppercase tracking-wider"

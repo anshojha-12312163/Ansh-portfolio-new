@@ -43,8 +43,8 @@ const contactMethods = [
 const socials = [
   {
     name: "GitHub",
-    username: "@anshojha-12312163",
-    href: "https://github.com/anshojha-12312163",
+    username: "@anshojha",
+    href: "https://github.com/anshojha",
     label: "Repositories & contributions",
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6">
